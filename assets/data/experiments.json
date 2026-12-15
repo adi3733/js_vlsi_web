@@ -1,0 +1,252 @@
+{
+    "javascript": [
+        {
+            "id": "js_exp_01",
+            "subject": "JavaScript",
+            "number": 1,
+            "title": "Experiment 1",
+            "htmlFiles": [
+                "assets/javascript/exp_01/Js1.html"
+            ],
+            "outputFile": "assets/javascript/exp_01/Exp.1.docx"
+        },
+        {
+            "id": "js_exp_02",
+            "subject": "JavaScript",
+            "number": 2,
+            "title": "Experiment 2",
+            "htmlFiles": [
+                "assets/javascript/exp_02/Js2a(Doc).html",
+                "assets/javascript/exp_02/Js2a.html",
+                "assets/javascript/exp_02/Js2b.html",
+                "assets/javascript/exp_02/Js2c(Doc).html",
+                "assets/javascript/exp_02/Js2c.html"
+            ],
+            "outputFile": "assets/javascript/exp_02/Exp.2.docx"
+        },
+        {
+            "id": "js_exp_03",
+            "subject": "JavaScript",
+            "number": 3,
+            "title": "Experiment 3",
+            "htmlFiles": [
+                "assets/javascript/exp_03/Js3a.html",
+                "assets/javascript/exp_03/Js3b.html",
+                "assets/javascript/exp_03/Js3c.html"
+            ],
+            "outputFile": "assets/javascript/exp_03/Exp.3.docx"
+        },
+        {
+            "id": "js_exp_04",
+            "subject": "JavaScript",
+            "number": 4,
+            "title": "Experiment 4",
+            "htmlFiles": [
+                "assets/javascript/exp_04/Js4a.html",
+                "assets/javascript/exp_04/Js4b.html",
+                "assets/javascript/exp_04/Js4c.html",
+                "assets/javascript/exp_04/Js4d.html"
+            ],
+            "outputFile": "assets/javascript/exp_04/Exp.4.docx"
+        },
+        {
+            "id": "js_exp_05",
+            "subject": "JavaScript",
+            "number": 5,
+            "title": "Experiment 5",
+            "htmlFiles": [
+                "assets/javascript/exp_05/Js5a.html"
+            ],
+            "outputFile": "assets/javascript/exp_05/Exp.5.docx"
+        },
+        {
+            "id": "js_exp_06",
+            "subject": "JavaScript",
+            "number": 6,
+            "title": "Experiment 6",
+            "htmlFiles": [
+                "assets/javascript/exp_06/Js6.html"
+            ],
+            "outputFile": "assets/javascript/exp_06/Exp.6.docx"
+        },
+        {
+            "id": "js_exp_07",
+            "subject": "JavaScript",
+            "number": 7,
+            "title": "Experiment 7",
+            "htmlFiles": [
+                "assets/javascript/exp_07/Js7.html"
+            ],
+            "outputFile": "assets/javascript/exp_07/Exp.7.docx"
+        },
+        {
+            "id": "js_exp_08",
+            "subject": "JavaScript",
+            "number": 8,
+            "title": "Experiment 8",
+            "htmlFiles": [
+                "assets/javascript/exp_08/Js8.html"
+            ],
+            "outputFile": "assets/javascript/exp_08/Exp.8.docx"
+        },
+        {
+            "id": "js_exp_09",
+            "subject": "JavaScript",
+            "number": 9,
+            "title": "Experiment 9",
+            "htmlFiles": [
+                "assets/javascript/exp_09/Js9.html"
+            ],
+            "outputFile": "assets/javascript/exp_09/Exp.9.docx"
+        }
+    ],
+    "vlsi": [
+        {
+            "id": "vlsi_exp_01",
+            "subject": "VLSI",
+            "number": 1,
+            "title": "ALU",
+            "type": "ise_design",
+            "images": [
+                "assets/vlsi/exp_01_ALU/Wizard.png",
+                "assets/vlsi/exp_01_ALU/OP.png"
+            ],
+            "documents": [
+                "assets/vlsi/exp_01_ALU/VLSI1_Adi.docx"
+            ],
+            "files": [
+                "assets/vlsi/exp_01_ALU/alu_4_bit.txt"
+            ]
+        },
+        {
+            "id": "vlsi_exp_02",
+            "subject": "VLSI",
+            "number": 2,
+            "title": "Universal Shift Register (USR)",
+            "type": "ise_design",
+            "images": [
+                "assets/vlsi/exp_02_USR/Wizard.png",
+                "assets/vlsi/exp_02_USR/OP.png"
+            ],
+            "documents": [
+                "assets/vlsi/exp_02_USR/Pr_2_USR.docx"
+            ],
+            "files": [
+                "assets/vlsi/exp_02_USR/usr.txt"
+            ]
+        },
+        {
+            "id": "vlsi_exp_03",
+            "subject": "VLSI",
+            "number": 3,
+            "title": "Experiment 3",
+            "type": "ise_design",
+            "images": [],
+            "documents": [],
+            "files": []
+        },
+        {
+            "id": "vlsi_exp_04",
+            "subject": "VLSI",
+            "number": 4,
+            "title": "Experiment 4",
+            "type": "ise_design",
+            "images": [],
+            "documents": [],
+            "files": []
+        },
+        {
+            "id": "vlsi_exp_05",
+            "subject": "VLSI",
+            "number": 5,
+            "title": "MOD-N Up/Down Counter",
+            "type": "ise_design",
+            "images": [
+                "assets/vlsi/exp_05_MOD_N/Wizard.png",
+                "assets/vlsi/exp_05_MOD_N/OP.png"
+            ],
+            "documents": [
+                "assets/vlsi/exp_05_MOD_N/MOD N.docx"
+            ],
+            "files": [
+                "assets/vlsi/exp_05_MOD_N/mod_n.txt"
+            ]
+        },
+        {
+            "id": "vlsi_exp_06",
+            "subject": "VLSI",
+            "number": 6,
+            "title": "CMOS",
+            "type": "microwind",
+            "images": [
+                "assets/vlsi/exp_06_CMOS/images/Inverter.png",
+                "assets/vlsi/exp_06_CMOS/images/Inverter_cap.png",
+                "assets/vlsi/exp_06_CMOS/images/NAND.png",
+                "assets/vlsi/exp_06_CMOS/images/NAND_cap.png",
+                "assets/vlsi/exp_06_CMOS/images/NOR.png",
+                "assets/vlsi/exp_06_CMOS/images/NOR_cap.png",
+                "assets/vlsi/exp_06_CMOS/images/Half_Adder_CKT.png",
+                "assets/vlsi/exp_06_CMOS/images/Half_Adder_CKT_msk.png"
+            ],
+            "documents": [
+                "assets/vlsi/exp_06_CMOS/CMOS Inverter, NAND, NOR gates.docx",
+                "assets/vlsi/exp_06_CMOS/Half Adder_NEW.docx"
+            ],
+            "files": [
+                "assets/vlsi/exp_06_CMOS/ckt_files/gotya_inverter.MSK",
+                "assets/vlsi/exp_06_CMOS/ckt_files/gotya_inverter_no_cap.MSK",
+                "assets/vlsi/exp_06_CMOS/ckt_files/gotya_NAND CAP.MSK",
+                "assets/vlsi/exp_06_CMOS/ckt_files/gotya_NAND.MSK",
+                "assets/vlsi/exp_06_CMOS/ckt_files/gotya_NOR CAP.MSK",
+                "assets/vlsi/exp_06_CMOS/ckt_files/gotya_NOR.MSK",
+                "assets/vlsi/exp_06_CMOS/ckt_files/Half_adder_SCH.sch",
+                "assets/vlsi/exp_06_CMOS/ckt_files/Half_adder_msk.MSK",
+                "assets/vlsi/exp_06_CMOS/ckt_files/Half_adder_verilog.txt"
+            ]
+        },
+        {
+            "id": "vlsi_exp_07",
+            "subject": "VLSI",
+            "number": 7,
+            "title": "2:1 MUX",
+            "type": "microwind",
+            "images": [
+                "assets/vlsi/exp_07_MUX/images/Mux Ckt.png",
+                "assets/vlsi/exp_07_MUX/images/Mux Ckt MSK.png",
+                "assets/vlsi/exp_07_MUX/images/Transmission Gate Ckt.png",
+                "assets/vlsi/exp_07_MUX/images/Transmission Gate  Ckt MSK.png"
+            ],
+            "documents": [
+                "assets/vlsi/exp_07_MUX/CMOS 2.1 Mux by conventional method.docx"
+            ],
+            "files": [
+                "assets/vlsi/exp_07_MUX/ckt_files/mux27.MSK",
+                "assets/vlsi/exp_07_MUX/ckt_files/mux27.sch",
+                "assets/vlsi/exp_07_MUX/ckt_files/mux27.txt",
+                "assets/vlsi/exp_07_MUX/ckt_files/Mux Schematic (Using Transmission Gate).sch",
+                "assets/vlsi/exp_07_MUX/ckt_files/Mux Schematic (Using Transmission Gate).txt",
+                "assets/vlsi/exp_07_MUX/ckt_files/MuxSchematicUsingTransmissionGate.MSK"
+            ]
+        },
+        {
+            "id": "vlsi_exp_08",
+            "subject": "VLSI",
+            "number": 8,
+            "title": "SRAM",
+            "type": "microwind",
+            "images": [
+                "assets/vlsi/exp_08_SRAM/images/SRAM ckt.png",
+                "assets/vlsi/exp_08_SRAM/images/SRAM ckt MSK.png",
+                "assets/vlsi/exp_08_SRAM/images/Sim_Screenshot.bmp"
+            ],
+            "documents": [
+                "assets/vlsi/exp_08_SRAM/SARAM.docx"
+            ],
+            "files": [
+                "assets/vlsi/exp_08_SRAM/ckt_files/SRAM.MSK",
+                "assets/vlsi/exp_08_SRAM/ckt_files/SRAM.sch",
+                "assets/vlsi/exp_08_SRAM/ckt_files/SRAM.txt"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+// DSCH Ver 3.0
+// 08-10-2026 18:58:01
+// D:\BE\VLSI\Pr\CMOS\net.sch
+
+module net( clk1,clk2,out1,out2);
+ input clk1,clk2;
+ output out1,out2;
+ wire w4,w5,w6,;
+ nand #(34) nand2_1(w4,clk2,clk1);
+ nand #(13) nand2_2(w5,w4,clk1);
+ nand #(13) nand2_3(w6,clk2,w4);
+ nand #(13) nand2_4(out2,w4,w4);
+ nand #(13) nand2_5(out1,w6,w5);
+endmodule
+
+// Simulation parameters in Verilog Format
+always
+#1000 clk1=~clk1;
+#2000 clk2=~clk2;
+
+// Simulation parameters
+// clk1 CLK 10.000 10.000
+// clk2 CLK 20.000 20.000

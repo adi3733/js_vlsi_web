@@ -1,0 +1,27 @@
+// DSCH Ver 3.0
+// 04-10-2026 12:31:43 AM
+// D:\Collage\4.BE\BE_Sagar_S\VLSI\Adi Try\Mux Schematic (Using Transmission Gate).sch
+
+module MuxSchematicUsingTransmissionGate( B,A,Sel,out1);
+ input B,A,Sel;
+ output out1;
+ wire w6,w7,w8;
+ not #(14) inv_1(w6,Sel);
+ not #(10) not1_2(w7,Sel);
+ nmos #(31) nmos1_3(out1,B,Sel); //  
+ pmos #(31) pmos1_4(out1,B,w7); //  
+ not #(10) not1_5(w8,w6);
+ nmos #(31) nmos1_6(out1,A,w6); //  
+ pmos #(31) pmos1_7(out1,A,w8); //  
+endmodule
+
+// Simulation parameters in Verilog Format
+always
+#1000 B=~B;
+#2000 A=~A;
+#4000 Sel=~Sel;
+
+// Simulation parameters
+// B CLK 10 10
+// A CLK 20 20
+// Sel CLK 40 40

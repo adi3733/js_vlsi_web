@@ -1,0 +1,46 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.NUMERIC_STD.ALL;
+
+entity alu_4_bit is
+    Port (
+        a       : in  STD_LOGIC_VECTOR(3 downto 0);
+        b       : in  STD_LOGIC_VECTOR(3 downto 0);
+        alu_out : out STD_LOGIC_VECTOR(3 downto 0);
+        sel     : in  STD_LOGIC_VECTOR(2 downto 0)
+    );
+end alu_4_bit;
+
+architecture Behavioral of alu_4_bit is
+begin
+
+    process(a, b, sel)
+    begin
+        case sel is
+            when "000" =>
+                alu_out <= std_logic_vector(unsigned(a) + unsigned(b));
+
+            when "001" =>
+                alu_out <= std_logic_vector(unsigned(a) - unsigned(b));
+
+            when "010" =>
+                alu_out <= a and b;
+
+            when "011" =>
+                alu_out <= a nand b;
+
+            when "100" =>
+                alu_out <= a xor b;
+
+            when "101" =>
+                alu_out <= a xnor b;
+
+            when "110" =>
+                alu_out <= a or b;
+
+            when others =>
+                alu_out <= a;
+        end case;
+    end process;
+
+end Behavioral;

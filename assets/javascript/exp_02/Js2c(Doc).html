@@ -1,0 +1,29 @@
+<html> 
+<head> 
+<title> JavaScript Program To Calculate The Area of a Circle </title> 
+</head> 
+
+<body> 
+
+<h1>Area of a circle</h1> 
+
+Enter the radius for your circle: 
+
+<input type="text" id="txtRadius" /> 
+
+<input type="button" value="Calculate" onClick="CalculateArea()" /> 
+
+<script> 
+
+function CalculateArea() { 
+
+    var radius = document.getElementById('txtRadius').value; 
+
+    document.write("The area of the circle is " + (radius * radius * Math.PI)); 
+
+} 
+
+</script> 
+
+</body> 
+</html>

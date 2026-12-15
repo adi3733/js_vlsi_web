@@ -1,0 +1,23 @@
+// DSCH Ver 3.0
+// 01-10-2026 14:39:52
+// D:\VLSI\DSCH\SRAM\SRAM.sch
+
+module SRAM( in1,in3,in4);
+ input in1,in3,in4;
+ wire w2,w3,;
+ not #(17) inv_1(w3,w2);
+ not #(17) inv_2(w2,w3);
+ nmos #(17) nmos_3(w2,in3,in4); // 1.0u 0.12u
+ nmos #(10) nmos_4(in1,w3,in4); // 1.0u 0.12u
+endmodule
+
+// Simulation parameters in Verilog Format
+always
+#1000 in1=~in1;
+#2000 in3=~in3;
+#4000 in4=~in4;
+
+// Simulation parameters
+// in1 CLK 10 10
+// in3 CLK 20 20
+// in4 CLK 40 40

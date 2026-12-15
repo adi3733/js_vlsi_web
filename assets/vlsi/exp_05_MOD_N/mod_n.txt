@@ -1,0 +1,46 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.NUMERIC_STD.ALL;
+
+entity mod_n is
+    Port (
+        rst : in  STD_LOGIC;
+        pr  : in  STD_LOGIC;
+        clk : in  STD_LOGIC;
+        dir : in  STD_LOGIC;
+        Q   : out STD_LOGIC_VECTOR(4 downto 0)
+    );
+end mod_n;
+
+architecture Behavioral of mod_n is
+    signal Qtemp : unsigned(4 downto 0) := (others => '0');
+begin
+
+    process(rst, pr, clk)
+    begin
+        if rst = '1' then
+            Qtemp <= (others => '0');
+
+        elsif pr = '1' then
+            Qtemp <= (others => '1');
+
+        elsif falling_edge(clk) then
+            if dir = '1' then
+                if Qtemp < 24 then
+                    Qtemp <= Qtemp + 1;
+                else
+                    Qtemp <= (others => '0');
+                end if;
+            else
+                if Qtemp > 0 then
+                    Qtemp <= Qtemp - 1;
+                else
+                    Qtemp <= to_unsigned(24, 5);
+                end if;
+            end if;
+        end if;
+    end process;
+
+    Q <= std_logic_vector(Qtemp);
+
+end Behavioral;
